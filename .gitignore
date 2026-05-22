@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# Spyder
+.spyproject/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated databases
+*.db
+
+# Cache files
+cache/
+
+# Parquet files
+*.parquet
+
+# Logs
+*.log

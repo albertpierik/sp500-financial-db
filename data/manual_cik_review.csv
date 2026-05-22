@@ -1,0 +1,50 @@
+ticker,decision,reason
+ABT,accept,Same historical company
+ACT,reject,Ticker now maps to a different entity
+AGL,reject,Ticker now maps to a different entity
+ATI,accept,Same historical company
+BBT,reject,Ticker now maps to a different entity
+BXP,accept,Same historical company
+CAG,accept,Same historical company
+CHRW,accept,Same historical company
+CLF,accept,Same historical company
+CNX,accept,Same historical company
+D,accept,Same historical company
+DD,accept,Same historical company
+DE,accept,Same historical company
+DHI,accept,Same historical company
+DV,reject,Ticker now maps to a different entity
+EP,reject,Ticker now maps to a different entity
+FTI,accept,Same historical company
+GLW,accept,Same historical company
+GWW,accept,Same historical company
+HIG,accept,Same historical company
+HPQ,accept,Same historical company
+JPM,accept,Same historical company
+LB,reject,Ticker now maps to a different entity
+LIFE,reject,Ticker now maps to a different entity
+LH,accept,Same historical company
+MCD,accept,Same historical company
+MCO,accept,Same historical company
+MMI,reject,Ticker now maps to a different entity
+NEM,accept,Same historical company
+NOV,accept,Same historical company
+NU,reject,Ticker now maps to a different entity
+NWL,accept,Same historical company
+PHM,accept,Same historical company
+POM,reject,Ticker now maps to a different entity
+ROP,accept,Same historical company
+S,reject,Ticker now maps to a different entity
+SCHW,accept,Same historical company
+SE,reject,Ticker now maps to a different entity
+SJM,accept,Same historical company
+SLB,accept,Same historical company
+SLE,reject,Ticker now maps to a different entity
+STI,reject,Ticker now maps to a different entity
+TE,reject,Ticker now maps to a different entity
+TROW,accept,Same historical company
+UNH,accept,Same historical company
+UPS,accept,Same historical company
+VFC,accept,Same historical company
+WEC,accept,Same historical company
+WMT,accept,Same historical company
